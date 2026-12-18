@@ -28,7 +28,7 @@ sysinfo = "0.40"
 jwalk = "0.9"
 rayon = "1"
 dashmap = "6"
-walkdir = "2"
+walkdir = "3"
 anyhow = "1"
 dirs = "7"
 
